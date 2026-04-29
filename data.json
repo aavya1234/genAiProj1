@@ -1,0 +1,20 @@
+[
+  {
+    "question": "who is the first prime minister of india",
+    "response": "Jawaharlal Nehru was the first Prime Minister of India.",
+    "rating": 4,
+    "timestamp": "2026-04-29 08:23:25.012784"
+  },
+  {
+    "question": "who is the first president of india",
+    "response": "This is a demo response. API is currently unavailable.",
+    "rating": 1,
+    "timestamp": "2026-04-29 08:23:55.346230"
+  },
+  {
+    "question": "what is artificial intelligence",
+    "response": "Artificial Intelligence is the simulation of human intelligence by machines.",
+    "rating": 3,
+    "timestamp": "2026-04-29 08:25:48.971585"
+  }
+]
